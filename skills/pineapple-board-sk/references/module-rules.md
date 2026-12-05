@@ -4,13 +4,13 @@
 
 | 模块 | 正面要求 | 负面要求 | 补充英文 |
 |---|---|---|---|
-| 调研数据 | 仅生成主题相关插图/图标，预留真实图表区；精确图表另外制作 | 假条形比例、假坐标、虚构引语 | supporting research illustrations, space for editable charts, no fabricated statistical proportions |
-| 用户画像 | 用服装、工具、姿态说明角色；预留角色、痛点、需求；按主辅权重制作；标记证据状态 | 虚构履历、刻板印象、重复完整旅程 | compact persona, clear role cues, no invented biographical details |
-| 用户旅程 | 阶段按确认顺序，简洁连续路径；行为/问题/机会留白对齐；编号与重点阶段一致 | 断裂、错序、所有节点高亮、复杂漫画 | ordered stages, continuous path, simplified action cues, critical stage emphasis |
-| 故事板 | 连续人物产品与事件；起因、压力、冲突、后果、继续；变化镜头；每幕配文留白 | 每幕同姿势、身份漂移、对白、小字、提前虚构方案 | continuous scenario, same character and product, varied framing, cause and consequence, blank captions |
-| 设计目标 | 研究收束为方向和范围；少量图形；不提前说明未定结构 | 空泛口号、未验证性能承诺 | research-to-design synthesis, scoped objectives, no unverified claims |
-| 产品展示 | 忠实于已确认形态、材质、比例；明确视角；场景说明尺度 | 擅自改设计、多余部件、随机品牌 | faithful product presentation, preserve geometry and materials |
-| 结构原理 | 依据结构资料选择爆炸/剖面/序列；连接与运动逻辑一致；标注留空 | 虚构连接、结构矛盾、随机尺寸 | reference-based structure illustration, consistent components and connections |
+| 调研数据 | 主题插图/图标 + 已定稿标题与结论短句直出（配 `VCK-01/04/08`）；精确统计图表/大表按策略 ② 留窗嵌回 | 假条形比例、假坐标、虚构引语 | supporting research illustrations with exact quoted headings, micro spec frame, window reserved for editable charts, no fabricated statistical proportions |
+| 用户画像 | 用服装、工具、姿态说明角色；角色、痛点、需求按定稿原文用双引号直出（配 `VCK-01/03/04`）；按主辅权重制作；标记证据状态 | 虚构履历、刻板印象、重复完整旅程 | compact persona, clear role cues, exact quoted persona labels, micro spec grid, no invented biographical details |
+| 用户旅程 | 阶段按确认顺序，简洁连续路径；行为/问题/机会行按定稿原文直出并对齐（配 `VCK-01/02/05/06`）；编号与重点阶段一致 | 断裂、错序、所有节点高亮、复杂漫画 | ordered stages, continuous path, simplified action cues, exact quoted stage texts, step ruler bar, critical stage emphasis |
+| 故事板 | 连续人物产品与事件；起因、压力、冲突、后果、继续；变化镜头；每幕配文按定稿原文直出（配 `VCK-01/02/05/06`） | 每幕同姿势、身份漂移、未定稿对白与多余小字、提前虚构方案 | continuous scenario, same character and product, varied framing, cause and consequence, exact quoted captions only |
+| 设计目标 | 研究收束为方向和范围；少量图形（配 `VCK-01/04/07`）；不提前说明未定结构 | 空泛口号、未验证性能承诺 | research-to-design synthesis, scoped objectives, 1px key-value matrix, no unverified claims |
+| 产品展示 | 忠实于已确认形态、材质、比例；明确视角；场景说明尺度（配 `VCK-01/02/03/07`） | 擅自改设计、多余部件、随机品牌 | faithful product presentation, preserve geometry and materials, drafting reticles and callout anchors |
+| 结构原理 | 依据结构资料选择爆炸/剖面/序列；连接与运动逻辑一致；标注按定稿原文直出（配 `VCK-01/02/03/04/07`） | 虚构连接、结构矛盾、随机尺寸 | reference-based structure illustration, consistent components and connections, chamfered detail loupe, exact quoted callout labels |
 | 验证 | 区分已实施与计划；展示测试条件/装置；真实结果用工具排入 | 假曲线、计划冒充实测、对照条件不同 | clear test setup, controlled variables, no fabricated results |
 | 文创系列 | 保持主题、文化原型与系列一致；包装、三视图相互对应 | 文化乱搭、错误原型、效果图冒充刀模 | coherent cultural series, faithful reference features, consistent packaging views |
 
@@ -30,3 +30,11 @@
 - **文创与包装**：真实文化原型需可回查；盲盒、礼盒、角色三视图要有跨模块一致的确认形态，技术刀模由准确尺寸/结构工具制作，不能把效果图当成刀模。
 - **局部替换**：已确认文字、数字、人物数量、故事顺序、装饰与画幅默认为冻结（除非当前任务明确改动）；比对原图，不以“整体更美观”接受非目标区变化。
 参考图逐图权限见 `reference-control.md`，提示词分类见 `prompt-schema.md`。
+
+## 2.1 两级模块化与防扭曲分层策略（v3.0.0 精确锁词带字直出 + ID-VCK + 策略 ②）
+- **整块成品板块带字带组件直出（C01–C05）**：适用于头图与洞察总览（C01）、用户旅程/故事板（C02）、机械原理演示（C04）与透视局部放大（C05）；均须先备齐 `⑥-A` 独立资产并词条化定稿文案，再结合 `L2 视觉基因包`、`⑤ 视觉母版` 与 **≥4 类 `ID-VCK` 视觉组件** 合成完整 `⑥-B` 成品板块图，将主标题、模块头、引线短标与精简词条用英文双引号 `""` 锁词直出。
+- **精装框架 + 原图精准嵌回（防扭曲策略 ②）**：遇到严禁变形的**真实测试性能曲线坐标数值、大段超长表格**（文字例外），以及**严苛尺寸工程三视图、多步精密实拍对比**（几何保真例外）时，由生图生成精装板块框架、编号大标题、`VCK` 标尺装饰（窗口外标题与标尺文字照常直出），核心实拍/三视图或真实矢量图表在第 ⑦ 步精确嵌回窗口。
+
+## 2.2 文案工业化词条化与真实性边界（v3.0.0 新增）
+- **长句压缩为词条（防糊字、防甩回 HTML）**：第 ② 步定稿文案时，必须主动将长段散文式描述压缩为 **键值规格表（`MATERIAL / MECHANISM / PROCESS`）**、**引线短词条（4–10 字）** 与 **步进标尺短语**，严禁把大段报告体文字塞进单张生图，更严禁借口字多把标题/标注甩给外层 HTML。
+- **骨架组件 vs 事实绑定组件**：`VCK-07/08`（同心圆靶标、十字准星、CMYK 色条、图号）属装饰骨架可按规范直接布设；`VCK-01–06`（引线、规格矩阵、特写窗）属事实绑定组件，尚无实测数值时只填核实结构名、材料名或型号代号，严禁为填满表格而编造假尺寸或假百分比。

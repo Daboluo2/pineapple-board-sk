@@ -39,7 +39,7 @@ visual_consensus:
   decoration_source: ''
   forbidden_styles: []
   framing: no_placeholder_boxes
-  ai_text: no_small_text
+  ai_text: locked_quoted_text_only  # C01–C05 仅直出双引号锁定原文；⑥-A 资产无字
 layout_reference:
   path: ''
   editable_html_path: ''
@@ -67,6 +67,9 @@ modules:
     text_area_mm: []
     text_position: ''
     copy_draft: ''
+    locked_copy: []  # 第②步定稿、随板块直出的精确原文
+    text_render_mode: direct  # direct / strategy2_embed
+    vck_components: []  # 本板块强制勾选的 ID-VCK 组件编号（P01–P07 必填 ≥4 类）
     character_count: null
     caption_count: null
     font_size_pt: null
@@ -108,7 +111,7 @@ confirmed_decisions: []
 下面字段作为可选扩展并入对应项目的YAML/JSON，不要求旧项目立刻补齐。不能将其误当成新的全局默认视觉偏好。
 
 ```yaml
-skill_version: '1.1.0'
+skill_version: '3.0.0'
 constraint_scopes:
   global_policy: []      # 仅Skill行为原则
   project_confirmed: [] # 当前项目已确认设计事实
