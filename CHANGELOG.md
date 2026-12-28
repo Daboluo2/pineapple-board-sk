@@ -1,5 +1,9 @@
 # 更新日志
 
+## v3.1.0（2026-12-28）
+- **暂时移除可编辑网页与配套脚本**：移除了 `editor-shell.html`、`editor.css`、`editor.js`、`board-editor.html`、`references/editable-layout.md` 以及 `scripts/` 下所有网页构建、预览、原型脚手架与测试脚本（本地已留完整备份），当前仓库聚焦规则、原型说明、ID-VCK 组件库、提示词施工单与验收规范。
+- **同步本地插件主本**：合并本地精简版 `SKILL.md` 与 `references/impeccable-integration.md`，明确默认不代开 Google Flow、PPT/展板任务默认只做审阅与修改、不自动执行整板整合。
+
 ## v3.0.0（2026-12-05）
 - **像素级美术指导重构**：针对 Antigravity 前端解耦倾向与 Nano Banana 忠实输入特性，重构总控定位与六层像素级施工单模板。
 - **内置 8 大高密度工业设计视觉组件库（ID-VCK）**：新增 `VCK-01` 至 `VCK-08` 规范与英文锚点术语表，`P01–P07` 强制勾选 ≥4 类直出。
